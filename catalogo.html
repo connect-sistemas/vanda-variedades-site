@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo — Vanda Variedades</title>
+<meta name="description" content="Catálogo da Vanda Variedades: alfaiataria, vestidos, conjuntos, croppeds, bodies, lingerie e fitness. Monte seu pedido e finalize pelo WhatsApp.">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header>
+  <div class="topo">
+    <a class="marca" href="index.html"><span class="script">Vanda</span><small>VARIEDADES</small></a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="catalogo.html" class="ativo">Catálogo</a>
+      <a href="sobre.html">A Loja</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <button class="btn-carrinho" onclick="abrirCarrinho()">🛍️ Meu pedido <span class="qtd" id="qtdTopo">0</span></button>
+  </div>
+</header>
+
+<section style="padding-top:40px">
+  <div class="titulo">
+    <div class="script">catálogo</div>
+    <h2>Nossas peças</h2>
+    <p>Escolha as peças e adicione ao pedido. No final, tudo chega organizado no nosso WhatsApp. Preços marcados como oferta são das promoções dos nossos posts — confirme no atendimento.</p>
+  </div>
+  <div class="filtros" id="filtros"></div>
+  <div class="grade" id="grade"></div>
+</section>
+
+<footer>
+  <div class="dentro">
+    <div class="marca"><span class="script">Vanda</span><small>VARIEDADES</small></div>
+    <div>
+      <p><strong style="color:#fff">Vanda Variedades</strong> — Centro, Pacajús/CE</p>
+      <p>Instagram: <a href="https://www.instagram.com/vandavariedades_oficial" target="_blank" rel="noopener">@vandavariedades_oficial</a></p>
+      <p>WhatsApp: <a href="https://wa.me/5585992471904" target="_blank" rel="noopener">(85) 99247-1904</a></p>
+    </div>
+    <a class="btn btn-terracota" href="catalogo.html">Montar meu pedido</a>
+  </div>
+  <div class="fino">Vanda Variedades © 2026 — Todos os direitos reservados.</div>
+</footer>
+<!-- PEDIDO -->
+<div class="fundo-modal" id="fundoModal" onclick="fecharCarrinho()"></div>
+<aside class="carrinho" id="carrinho" aria-label="Meu pedido">
+  <div class="cab">
+    <h3>🛍️ Meu pedido</h3>
+    <button class="fechar" onclick="fecharCarrinho()" aria-label="Fechar">×</button>
+  </div>
+  <div class="itens" id="itens"></div>
+  <div class="rodape-carrinho">
+    <input class="campo" id="nomeCliente" type="text" placeholder="Seu nome (opcional)">
+    <input class="campo" id="obsPedido" type="text" placeholder="Observações: tamanho, cor... (opcional)">
+    <div class="total-linha"><span>Total dos itens com preço</span><span id="totalValor">R$ 0,00</span></div>
+    <p class="aviso" id="avisoConsulta"></p>
+    <button class="btn-finalizar" id="btnFinalizar" onclick="finalizarPedido()">Finalizar pedido no WhatsApp</button>
+  </div>
+</aside>
+<a class="whats-flut" href="https://wa.me/5585992471904?text=Ol%C3%A1%2C%20Vanda%20Variedades!%20Vim%20pelo%20site%20e%20quero%20atendimento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8C7.6.8.8 7.6.8 16c0 2.7.7 5.3 2 7.6L.8 31.2l7.8-2c2.2 1.2 4.7 1.9 7.4 1.9 8.4 0 15.2-6.8 15.2-15.2S24.4.8 16 .8zm0 27.7c-2.4 0-4.7-.6-6.7-1.9l-.5-.3-4.6 1.2 1.2-4.5-.3-.5c-1.3-2-2-4.3-2-6.6C3.1 8.9 8.9 3.1 16 3.1S28.9 8.9 28.9 16 23.1 28.5 16 28.5zm8.3-7.5c-.5-.2-2.7-1.3-3.1-1.5-.4-.2-.7-.2-1 .2-.3.5-1.1 1.4-1.4 1.7-.3.3-.5.3-1 .1-.5-.2-1.9-.7-3.7-2.3-1.4-1.2-2.3-2.7-2.6-3.2-.3-.5 0-.7.2-1l.9-1.1c.2-.3.3-.5.5-.8.2-.3.1-.6 0-.8l-1.4-3.4c-.4-.9-.8-.8-1-.8h-.9c-.3 0-.8.1-1.2.6-.4.5-1.6 1.6-1.6 4s1.7 4.8 1.9 5.1c.2.3 3.3 5 8 7 .8.3 1.5.6 2 .7 1.4.5 1.7.4 2.3.3.7-.1 2.7-1.1 3-2.2.4-1.1.4-2 .3-2.2-.1-.2-.4-.3-.9-.5z"/></svg>
+</a>
+<div class="toast" id="toast">Adicionado ao pedido ✔</div>
+<script src="js/app.js"></script>
+</body>
+</html>
